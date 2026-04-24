@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Красная книга Волгоградской области | Редкие животные</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="hero">
+            <svg width="80" height="100" viewBox="0 0 200 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="20" y="20" width="160" height="200" rx="15" fill="#f9e076" stroke="#b8960c" stroke-width="8"/>
+                <rect x="80" y="170" width="40" height="50" fill="#6b4f3c"/>
+                <polygon points="100,30 170,150 30,150" fill="#8b1a1a" stroke="#5c0e0e" stroke-width="5"/>
+                <circle cx="100" cy="120" r="20" fill="#f9e076" stroke="#b8960c" stroke-width="4"/>
+                <text x="100" y="130" text-anchor="middle" fill="#3b2b1a" font-size="24" font-weight="bold">34</text>
+            </svg>
+            <h1>Красная книга<br>Волгоградской области</h1>
+            <p class="subtitle">Животные и птицы, нуждающиеся в особой охране на территории региона</p>
+        </div>
+
+        <div class="intro-text">
+            🌾 Степи, Волго-Ахтубинская пойма и полупустыни — дом для уникальных, но уязвимых видов. <br>
+            <small>Нажмите на карточку, чтобы узнать историю животного</small>
+        </div>
+
+        <div class="categories">
+            <button class="cat-btn active" data-filter="all">Все виды</button>
+            <button class="cat-btn" data-filter="bird">🪽 Птицы</button>
+            <button class="cat-btn" data-filter="mammal">🐾 Млекопитающие</button>
+            <button class="cat-btn" data-filter="reptile">🦎 Рептилии</button>
+            <button class="cat-btn" data-filter="fish">🐟 Рыбы</button>
+        </div>
+
+        <div class="grid" id="animalGrid"></div>
+
+        <div class="help-section">
+            <h2>🆘 Что делать, если вы нашли раненое животное?</h2>
+            <p class="help-subtitle">Пошаговая инструкция и контакты служб спасения Волгоградской области</p>
+            
+            <div class="help-steps">
+                <div class="help-step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Оцените ситуацию</h3>
+                        <p>Не приближайтесь к дикому животному без необходимости. Убедитесь, что ему действительно нужна помощь (рана, кровь, сломанное крыло, не может двигаться).</p>
+                    </div>
+                </div>
+                
+                <div class="help-step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Обеспечьте безопасность</h3>
+                        <p>Не пытайтесь лечить животное самостоятельно. Крупные птицы и звери могут быть опасны. Используйте плотные перчатки, накройте животное тканью.</p>
+                    </div>
+                </div>
+                
+                <div class="help-step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Позвоните специалистам</h3>
+                        <p>Свяжитесь с ближайшей службой спасения животных или природоохранной организацией. Опишите состояние животного, местонахождение и вид (если знаете).</p>
+                    </div>
+                </div>
+                
+                <div class="help-step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Дождитесь помощи</h3>
+                        <p>Оставайтесь на месте до прибытия специалистов. Не давайте животному еду и воду без консультации с ветеринаром.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contacts-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">📞</div>
+                    <h3>Единая служба спасения</h3>
+                    <p>Звоните по номеру <strong>112</strong> с мобильного телефона. Диспетчер направит ближайшую службу.</p>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">🏥</div>
+                    <h3>Ветеринарная служба Волгограда</h3>
+                    <p>Городская станция по борьбе с болезнями животных: <strong>+7 (8442) 24-15-60</strong></p>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">🌳</div>
+                    <h3>Комитет природных ресурсов</h3>
+                    <p>Телефон горячей линии: <strong>+7 (8442) 35-31-01</strong></p>
+                    <p>Email: <strong>oblnature@volganet.ru</strong></p>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">🦅</div>
+                    <h3>Центр реабилитации диких животных</h3>
+                    <p>Природный парк «Волго-Ахтубинская пойма»: <strong>+7 (84479) 5-36-65</strong></p>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">🔍</div>
+                    <h3>Росприроднадзор</h3>
+                    <p>Дежурная часть по Волгоградской области: <strong>+7 (8442) 94-84-26</strong></p>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">🏞️</div>
+                    <h3>Природный парк «Донской»</h3>
+                    <p>Телефон администрации: <strong>+7 (84464) 3-31-51</strong></p>
+                </div>
+            </div>
+
+            <div class="help-note">
+                <h3>⚠️ Важно знать</h3>
+                <ul>
+                    <li>За незаконное изъятие краснокнижных животных из природы грозит <strong>уголовная ответственность</strong> (ст. 258.1 УК РФ)</li>
+                    <li>Передача животного специалистам освобождает вас от ответственности</li>
+                    <li>Сфотографируйте животное до приезда специалистов — это поможет определить вид</li>
+                    <li>Не публикуйте точное местоположение редких видов в соцсетях — это привлекает браконьеров</li>
+                </ul>
+            </div>
+        </div>
+
+        <footer>
+            © 2026 Красная книга Волгоградской области: редкие и исчезающие виды животных <br>Информация предоставлена на основе Красной книги региона.
+        </footer>
+    </div>
+
+    <div class="modal-overlay" id="modal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-header">
+                <span class="modal-emoji" id="modalEmoji"></span>
+                <h2 class="modal-title" id="modalTitle"></h2>
+                <p class="modal-latin" id="modalLatin"></p>
+            </div>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img id="modalImage" src="" alt="">
+                </div>
+                <div class="modal-info">
+                    <div class="modal-status" id="modalStatus"></div>
+                    <div class="modal-description" id="modalDescription"></div>
+                    <div class="modal-history" id="modalHistory"></div>
+                    <div class="modal-tags" id="modalTags"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
